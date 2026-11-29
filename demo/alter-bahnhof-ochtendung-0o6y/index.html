@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Alter Bahnhof Ochtendung · Speisekarte</title>
+<meta name="description" content="Speisekarte Alter Bahnhof Ochtendung, Bahnhofstraße 88, 56299 Ochtendung. Demo-Entwurf.">
+<style>
+:root{--c1:#7a2e1d;--c2:#3f1710;--acc:#e0b872;--bg:#faf7f2;--ink:#221d1b;--mut:#6b625d;--line:rgba(0,0,0,.1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:116px;-webkit-text-size-adjust:100%}
+body{font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden}
+.hero{background:linear-gradient(160deg,var(--c1),var(--c2));color:#fff;padding:44px 20px 36px}
+.in{max-width:760px;margin:0 auto}
+.tag{display:inline-block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);border:1px solid rgba(255,255,255,.25);padding:5px 12px;border-radius:99px;margin-bottom:16px}
+h1{font-size:clamp(34px,9vw,56px);line-height:1.02;letter-spacing:-.01em;margin-bottom:14px}
+.lead{opacity:.88;max-width:520px;margin-bottom:22px}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--acc);color:#1b1410;font-weight:700;padding:12px 20px;border-radius:99px;text-decoration:none;font-size:15px}
+.btn.o{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4)}
+.bar{position:sticky;top:0;z-index:20;background:rgba(250,247,242,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px 0 8px}
+.bar input{display:block;width:calc(100% - 32px);max-width:728px;margin:0 auto 8px;padding:11px 16px;font-size:16px;border:1px solid var(--line);border-radius:99px;background:#fff;color:var(--ink)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:0 16px;scrollbar-width:none;max-width:760px;margin:0 auto}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;font-size:14px;font-weight:600;color:var(--c1);background:#fff;border:1px solid var(--line);padding:7px 14px;border-radius:99px;text-decoration:none}
+main{max-width:760px;margin:0 auto;padding:8px 16px 40px}
+.cat{padding-top:26px}
+h2{font-size:24px;color:var(--c1);padding-bottom:6px;border-bottom:2px solid var(--acc);margin-bottom:4px}
+.note{color:var(--mut);font-size:14px;margin:6px 0 2px}
+ul{list-style:none}
+.it{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.it b{display:block;font-weight:650}
+.it span{display:block;font-size:14px;color:var(--mut)}
+.it em{font-style:normal;font-weight:700;white-space:nowrap;color:var(--c1)}
+.hide{display:none}
+#none{display:none;text-align:center;color:var(--mut);padding:40px 0}
+footer{background:var(--c2);color:#e9e2dc;padding:30px 20px 46px;font-size:14px}
+footer b{color:#fff}
+.demo{margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.18);opacity:.75;font-size:13px}
+</style></head><body>
+<header class="hero"><div class="in">
+<span class="tag">Restaurant in Ochtendung</span>
+<h1>Alter Bahnhof Ochtendung</h1>
+<p class="lead">Suppen, Toast, Schnitzel, Burger und Desserts, übersichtlich auf dem Handy. Zum Suchen und Filtern.</p>
+<div class="btns"><a class="btn" href="#c0">Zur Speisekarte</a></div>
+</div></header>
+<div class="bar"><input id="q" type="search" placeholder="Gericht suchen" aria-label="Gericht suchen"><nav class="chips"><a href="#c0">Start Gleis</a><a href="#c1">Frische Abfahrt</a><a href="#c2">Toast à la Alter Bahnhof</a><a href="#c3">Vegetarisch</a><a href="#c4">Dampflok Fleisch</a><a href="#c5">Burger</a><a href="#c6">Dessert</a><a href="#c7">Kleine Fahrgäste</a></nav></div>
+<main><section class="cat" id="c0"><h2>Start Gleis</h2><ul><li class="it" data-s="tagessuppe "><div><b>Tagessuppe</b></div><em>6,90 &euro;</em></li><li class="it" data-s="feldsalat mit karamellisiertem ziegenkäse kartoffel- oder granatapfeldressing, mit baguette"><div><b>Feldsalat mit karamellisiertem Ziegenkäse</b><span>Kartoffel- oder Granatapfeldressing, mit Baguette</span></div><em>14,50 &euro;</em></li></ul></section><section class="cat" id="c1"><h2>Frische Abfahrt</h2><ul><li class="it" data-s="couscous-bowl edamame, rote bete, mais, kichererbsen, möhren, salat, gurke und tomate; kartoffel- oder granatapfeldressing, mit baguette"><div><b>Couscous-Bowl</b><span>Edamame, Rote Bete, Mais, Kichererbsen, Möhren, Salat, Gurke und Tomate; Kartoffel- oder Granatapfeldressing, mit Baguette</span></div><em>14,90 &euro;</em></li><li class="it" data-s="beilage putenbruststreifen "><div><b>Beilage Putenbruststreifen</b></div><em>5,00 &euro;</em></li><li class="it" data-s="beilage feta "><div><b>Beilage Feta</b></div><em>4,00 &euro;</em></li><li class="it" data-s="beilage falafel-bällchen "><div><b>Beilage Falafel-Bällchen</b></div><em>5,00 &euro;</em></li><li class="it" data-s="beilage gebratene champignons "><div><b>Beilage gebratene Champignons</b></div><em>4,00 &euro;</em></li></ul></section><section class="cat" id="c2"><h2>Toast à la Alter Bahnhof</h2><ul><li class="it" data-s="toast orient-express hinterkochschinken, pfirsiche, erbsen, putenbrust, leicht scharfe currysauce, überbacken"><div><b>Toast Orient-Express</b><span>Hinterkochschinken, Pfirsiche, Erbsen, Putenbrust, leicht scharfe Currysauce, überbacken</span></div><em>13,90 &euro;</em></li><li class="it" data-s="toast champi hinterkochschinken, champignons, sauce hollandaise, überbacken"><div><b>Toast Champi</b><span>Hinterkochschinken, Champignons, Sauce Hollandaise, überbacken</span></div><em>13,90 &euro;</em></li><li class="it" data-s="toast hawaii hinterkochschinken, ananas, überbacken"><div><b>Toast Hawaii</b><span>Hinterkochschinken, Ananas, überbacken</span></div><em>13,90 &euro;</em></li></ul></section><section class="cat" id="c3"><h2>Vegetarisch</h2><ul><li class="it" data-s="käsespätzle mit röstzwiebeln"><div><b>Käsespätzle</b><span>mit Röstzwiebeln</span></div><em>13,90 &euro;</em></li><li class="it" data-s="mediterrane gnocchi-pfanne zucchini, schalotten, oliven, tomaten, knoblauch, mozzarella"><div><b>Mediterrane Gnocchi-Pfanne</b><span>Zucchini, Schalotten, Oliven, Tomaten, Knoblauch, Mozzarella</span></div><em>13,90 &euro;</em></li></ul></section><section class="cat" id="c4"><h2>Dampflok Fleisch</h2><ul><li class="it" data-s="schnitzel vom schwein wiener art mit pommes oder backofenkartoffeln und beilagensalat oder gemüse der saison"><div><b>Schnitzel vom Schwein Wiener Art</b><span>mit Pommes oder Backofenkartoffeln und Beilagensalat oder Gemüse der Saison</span></div><em>19,50 &euro;</em></li><li class="it" data-s="schnitzel vom schwein mit champignonsoße mit pommes oder backofenkartoffeln und beilagensalat oder gemüse der saison"><div><b>Schnitzel vom Schwein mit Champignonsoße</b><span>mit Pommes oder Backofenkartoffeln und Beilagensalat oder Gemüse der Saison</span></div><em>22,50 &euro;</em></li></ul></section><section class="cat" id="c5"><h2>Burger</h2><ul><li class="it" data-s="burger bahnhof rinderpatty, salat, gurke, tomate, karamellisierte zwiebeln, pikante burgersauce, schmelzkäse, mit pommes"><div><b>Burger Bahnhof</b><span>Rinderpatty, Salat, Gurke, Tomate, karamellisierte Zwiebeln, pikante Burgersauce, Schmelzkäse, mit Pommes</span></div><em>16,90 &euro;</em></li><li class="it" data-s="burger chicken gegrillte putenbrust, mit gleichen beilagen und zutaten, mit pommes"><div><b>Burger Chicken</b><span>gegrillte Putenbrust, mit gleichen Beilagen und Zutaten, mit Pommes</span></div><em>16,90 &euro;</em></li></ul></section><section class="cat" id="c6"><h2>Dessert</h2><ul><li class="it" data-s="warmer schoko-brownie mit vanilleeis"><div><b>Warmer Schoko-Brownie</b><span>mit Vanilleeis</span></div><em>7,90 &euro;</em></li><li class="it" data-s="vanilleeis mit heißen himbeeren "><div><b>Vanilleeis mit heißen Himbeeren</b></div><em>7,90 &euro;</em></li><li class="it" data-s="affogato espresso mit einer kugel vanilleeis"><div><b>Affogato</b><span>Espresso mit einer Kugel Vanilleeis</span></div><em>4,50 &euro;</em></li></ul></section><section class="cat" id="c7"><h2>Kleine Fahrgäste</h2><ul><li class="it" data-s="kleines schnitzel mit pommes "><div><b>Kleines Schnitzel mit Pommes</b></div><em>7,90 &euro;</em></li><li class="it" data-s="chicken-nuggets mit pommes "><div><b>Chicken-Nuggets mit Pommes</b></div><em>6,90 &euro;</em></li></ul></section><p id="none">Nichts gefunden.</p></main>
+<footer><div class="in"><b>Alter Bahnhof Ochtendung</b><br>Bahnhofstraße 88, 56299 Ochtendung
+<div class="demo">Demo-Entwurf, noch nicht veröffentlicht. Preise laut öffentlichem Verzeichnis (speisekarte.de), Stand Februar 2026. Maßgeblich ist die Karte vor Ort. Angaben zu Allergenen und Zusatzstoffen erhalten Sie vor Ort.</div></div></footer>
+<script>
+var q=document.getElementById('q');q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),n=0;
+document.querySelectorAll('.it').forEach(function(e){var ok=!v||e.dataset.s.indexOf(v)>-1;e.classList.toggle('hide',!ok);if(ok)n++});
+document.querySelectorAll('.cat').forEach(function(s){s.classList.toggle('hide',!s.querySelector('.it:not(.hide)'))});
+document.getElementById('none').style.display=n?'none':'block'});
+</script></body></html>
