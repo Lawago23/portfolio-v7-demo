@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Eiscafé Peccati di Gola · Speisekarte</title>
+<meta name="description" content="Speisekarte Eiscafé Peccati di Gola, Neuwied. Demo-Entwurf.">
+<style>
+:root{--c1:#a8325e;--c2:#4a1530;--acc:#f4c7d6;--bg:#fff8f9;--ink:#221d1b;--mut:#6b625d;--line:rgba(0,0,0,.1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:116px;-webkit-text-size-adjust:100%}
+body{font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden}
+.hero{background:linear-gradient(160deg,var(--c1),var(--c2));color:#fff;padding:44px 20px 36px}
+.in{max-width:760px;margin:0 auto}
+.tag{display:inline-block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);border:1px solid rgba(255,255,255,.25);padding:5px 12px;border-radius:99px;margin-bottom:16px}
+h1{font-size:clamp(34px,9vw,56px);line-height:1.02;letter-spacing:-.01em;margin-bottom:14px}
+.lead{opacity:.88;max-width:520px;margin-bottom:22px}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--acc);color:#1b1410;font-weight:700;padding:12px 20px;border-radius:99px;text-decoration:none;font-size:15px}
+.btn.o{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4)}
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,#fff8f9 96%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px 0 8px}
+.bar input{display:block;width:calc(100% - 32px);max-width:728px;margin:0 auto 8px;padding:11px 16px;font-size:16px;border:1px solid var(--line);border-radius:99px;background:#fff;color:var(--ink)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:0 16px;scrollbar-width:none;max-width:760px;margin:0 auto}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;font-size:14px;font-weight:600;color:var(--c1);background:#fff;border:1px solid var(--line);padding:7px 14px;border-radius:99px;text-decoration:none}
+main{max-width:760px;margin:0 auto;padding:8px 16px 40px}
+.cat{padding-top:26px}
+h2{font-size:24px;color:var(--c1);padding-bottom:6px;border-bottom:2px solid var(--acc);margin-bottom:4px}
+.note{color:var(--mut);font-size:14px;margin:6px 0 2px}
+ul{list-style:none}
+.it{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.it b{display:block;font-weight:650}
+.it span{display:block;font-size:14px;color:var(--mut)}
+.it em{font-style:normal;font-weight:700;white-space:nowrap;color:var(--c1)}
+.hide{display:none}
+#none{display:none;text-align:center;color:var(--mut);padding:40px 0}
+footer{background:var(--c2);color:#e9e2dc;padding:30px 20px 46px;font-size:14px}
+footer b{color:#fff}
+.demo{margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.18);opacity:.75;font-size:13px}
+</style></head><body>
+<header class="hero"><div class="in">
+<span class="tag">Eiscafé in Neuwied</span>
+<h1>Eiscafé Peccati di Gola</h1>
+<p class="lead">Eisbecher und Eisspezialitäten, übersichtlich auf dem Handy. Zum Suchen und Filtern.</p>
+<div class="btns"><a class="btn" href="#c0">Zur Speisekarte</a></div>
+</div></header>
+<div class="bar"><input id="q" type="search" placeholder="Gericht suchen" aria-label="Gericht suchen"><nav class="chips"><a href="#c0">Eisbecher</a></nav></div>
+<main><section class="cat" id="c0"><h2>Eisbecher</h2><ul><li class="it" data-s="eisschokolade vanille- und schokoeis mit sahne und kakao"><div><b>Eisschokolade</b><span>Vanille- und Schokoeis mit Sahne und Kakao</span></div><em>4,40 &euro;</em></li><li class="it" data-s="schokobecher schokoeis, stracciatella, sahne, schokosauce"><div><b>Schokobecher</b><span>Schokoeis, Stracciatella, Sahne, Schokosauce</span></div><em>4,50 &euro;</em></li><li class="it" data-s="nuss becher vanille- und nusseis, nüsse, sahne, nusssauce"><div><b>Nuss Becher</b><span>Vanille- und Nusseis, Nüsse, Sahne, Nusssauce</span></div><em>4,50 &euro;</em></li><li class="it" data-s="lasagne teller vanilleeis, waldfrüchte, sahne, waldfruchtsauce"><div><b>Lasagne Teller</b><span>Vanilleeis, Waldfrüchte, Sahne, Waldfruchtsauce</span></div><em>4,80 &euro;</em></li><li class="it" data-s="walnuss becher vanille- und walnusseis, walnüsse, sahne, nusssauce"><div><b>Walnuss Becher</b><span>Vanille- und Walnusseis, Walnüsse, Sahne, Nusssauce</span></div><em>4,50 &euro;</em></li><li class="it" data-s="amarena becher amarena- und vanilleeis, amarenakirschen, kirschsauce"><div><b>Amarena Becher</b><span>Amarena- und Vanilleeis, Amarenakirschen, Kirschsauce</span></div><em>4,80 &euro;</em></li><li class="it" data-s="erdbeer becher vanilleeis, erdbeeren, sahne, erdbeersauce"><div><b>Erdbeer Becher</b><span>Vanilleeis, Erdbeeren, Sahne, Erdbeersauce</span></div><em>4,80 &euro;</em></li><li class="it" data-s="eiskaffee vanille- und mokkaeis, kaffee, sahne, schokosauce"><div><b>Eiskaffee</b><span>Vanille- und Mokkaeis, Kaffee, Sahne, Schokosauce</span></div><em>4,50 &euro;</em></li><li class="it" data-s="spaghettieis vanilleeis, sahne, erdbeersauce, weiße schokoraspel"><div><b>Spaghettieis</b><span>Vanilleeis, Sahne, Erdbeersauce, weiße Schokoraspel</span></div><em>4,80 &euro;</em></li><li class="it" data-s="krokant becher vanille- und krokanteis, sahne, nusssauce, krokant"><div><b>Krokant Becher</b><span>Vanille- und Krokanteis, Sahne, Nusssauce, Krokant</span></div><em>4,80 &euro;</em></li><li class="it" data-s="frucht becher vanille- und fruchteis, früchte, sahne, erdbeersauce"><div><b>Frucht Becher</b><span>Vanille- und Fruchteis, Früchte, Sahne, Erdbeersauce</span></div><em>4,80 &euro;</em></li><li class="it" data-s="rocher becher vanille- und rochereis, rocherkugeln, sahne, schokoladen- und nusssauce"><div><b>Rocher Becher</b><span>Vanille- und Rochereis, Rocherkugeln, Sahne, Schokoladen- und Nusssauce</span></div><em>5,80 &euro;</em></li><li class="it" data-s="hawaii becher vanille- und fruchteis, früchte, sahne, drei saucen"><div><b>Hawaii Becher</b><span>Vanille- und Fruchteis, Früchte, Sahne, drei Saucen</span></div><em>5,80 &euro;</em></li><li class="it" data-s="phantasie becher die kreative wahl des hauses"><div><b>Phantasie Becher</b><span>Die kreative Wahl des Hauses</span></div><em>6,00 &euro;</em></li><li class="it" data-s="melonen becher fruchteis, frische melone, sahne, fruchtsauce, melonenlikör"><div><b>Melonen Becher</b><span>Fruchteis, frische Melone, Sahne, Fruchtsauce, Melonenlikör</span></div><em>7,00 &euro;</em></li><li class="it" data-s="raffaello becher vanille- und raffaelloeis, raffaellokugel, sahne, kokossauce"><div><b>Raffaello Becher</b><span>Vanille- und Raffaelloeis, Raffaellokugel, Sahne, Kokossauce</span></div><em>5,80 &euro;</em></li><li class="it" data-s="bananensplit vanille-, schoko- und bananeneis, banane, sahne, schoko- und bananensauce"><div><b>Bananensplit</b><span>Vanille-, Schoko- und Bananeneis, Banane, Sahne, Schoko- und Bananensauce</span></div><em>4,80 &euro;</em></li><li class="it" data-s="waldfrucht becher vanille- und waldfruchteis, waldfrüchte, sahne, waldfruchtsauce"><div><b>Waldfrucht Becher</b><span>Vanille- und Waldfruchteis, Waldfrüchte, Sahne, Waldfruchtsauce</span></div><em>6,00 &euro;</em></li></ul></section><p id="none">Nichts gefunden.</p></main>
+<footer><div class="in"><b>Eiscafé Peccati di Gola</b><br>Neuwied
+<div class="demo">Demo-Entwurf, noch nicht veröffentlicht. Preise laut öffentlichem Verzeichnis (speisekarte.de, Stand Juli 2024). Maßgeblich ist die Karte vor Ort. Angaben zu Allergenen und Zusatzstoffen erhalten Sie vor Ort.</div></div></footer>
+<script>
+var q=document.getElementById('q');q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),n=0;
+document.querySelectorAll('.it').forEach(function(e){var ok=!v||e.dataset.s.indexOf(v)>-1;e.classList.toggle('hide',!ok);if(ok)n++});
+document.querySelectorAll('.cat').forEach(function(s){s.classList.toggle('hide',!s.querySelector('.it:not(.hide)'))});
+document.getElementById('none').style.display=n?'none':'block'});
+</script></body></html>
