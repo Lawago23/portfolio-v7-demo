@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Severus-Stube · Speisekarte</title>
+<meta name="description" content="Speisekarte Severus-Stube, Untere Marktstraße 7, 56154 Boppard. Demo-Entwurf.">
+<style>
+:root{--c1:#5b2a2a;--c2:#2e1313;--acc:#d6a95a;--bg:#faf7f2;--ink:#221d1b;--mut:#6b625d;--line:rgba(0,0,0,.1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:116px;-webkit-text-size-adjust:100%}
+body{font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden}
+.hero{background:linear-gradient(160deg,var(--c1),var(--c2));color:#fff;padding:44px 20px 36px}
+.in{max-width:760px;margin:0 auto}
+.tag{display:inline-block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);border:1px solid rgba(255,255,255,.25);padding:5px 12px;border-radius:99px;margin-bottom:16px}
+h1{font-size:clamp(34px,9vw,56px);line-height:1.02;letter-spacing:-.01em;margin-bottom:14px}
+.lead{opacity:.88;max-width:520px;margin-bottom:22px}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--acc);color:#1b1410;font-weight:700;padding:12px 20px;border-radius:99px;text-decoration:none;font-size:15px}
+.btn.o{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4)}
+.bar{position:sticky;top:0;z-index:20;background:rgba(250,247,242,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px 0 8px}
+.bar input{display:block;width:calc(100% - 32px);max-width:728px;margin:0 auto 8px;padding:11px 16px;font-size:16px;border:1px solid var(--line);border-radius:99px;background:#fff;color:var(--ink)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:0 16px;scrollbar-width:none;max-width:760px;margin:0 auto}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;font-size:14px;font-weight:600;color:var(--c1);background:#fff;border:1px solid var(--line);padding:7px 14px;border-radius:99px;text-decoration:none}
+main{max-width:760px;margin:0 auto;padding:8px 16px 40px}
+.cat{padding-top:26px}
+h2{font-size:24px;color:var(--c1);padding-bottom:6px;border-bottom:2px solid var(--acc);margin-bottom:4px}
+.note{color:var(--mut);font-size:14px;margin:6px 0 2px}
+ul{list-style:none}
+.it{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.it b{display:block;font-weight:650}
+.it span{display:block;font-size:14px;color:var(--mut)}
+.it em{font-style:normal;font-weight:700;white-space:nowrap;color:var(--c1)}
+.hide{display:none}
+#none{display:none;text-align:center;color:var(--mut);padding:40px 0}
+footer{background:var(--c2);color:#e9e2dc;padding:30px 20px 46px;font-size:14px}
+footer b{color:#fff}
+.demo{margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.18);opacity:.75;font-size:13px}
+</style></head><body>
+<header class="hero"><div class="in">
+<span class="tag">Gutbürgerliche Küche in Boppard</span>
+<h1>Severus-Stube</h1>
+<p class="lead">Suppen, Salate, Hauptgerichte und Dessert, übersichtlich auf dem Handy. Zum Suchen und Filtern.</p>
+<div class="btns"><a class="btn o" href="#c0">Zur Speisekarte</a></div>
+</div></header>
+<div class="bar"><input id="q" type="search" placeholder="Gericht suchen" aria-label="Gericht suchen"><nav class="chips"><a href="#c0">Suppen</a><a href="#c1">Kleine Gerichte und Vorspeisen</a><a href="#c2">Salate</a><a href="#c3">Hauptgerichte</a><a href="#c4">Dessert</a></nav></div>
+<main><section class="cat" id="c0"><h2>Suppen</h2><ul><li class="it" data-s="klassisches zwiebelsüppchen (vegetarisch) mit einem käse-crostini"><div><b>Klassisches Zwiebelsüppchen (vegetarisch)</b><span>mit einem Käse-Crostini</span></div><em>5,20 &euro;</em></li><li class="it" data-s="rinderkraftbrühe mit backerbsen, suppengrün und rinderklein"><div><b>Rinderkraftbrühe</b><span>mit Backerbsen, Suppengrün und Rinderklein</span></div><em>5,60 &euro;</em></li></ul></section><section class="cat" id="c1"><h2>Kleine Gerichte und Vorspeisen</h2><ul><li class="it" data-s="gebackener camembert mit preiselbeergelee, frittierter petersilie und salatbouquet"><div><b>Gebackener Camembert</b><span>mit Preiselbeergelee, frittierter Petersilie und Salatbouquet</span></div><em>7,40 &euro;</em></li><li class="it" data-s="ragout fin in einer königinpastete aus feiner hühnchenbrust, verfeinert mit zitronensaft und worcestershiresauce"><div><b>Ragout fin in einer Königinpastete</b><span>aus feiner Hühnchenbrust, verfeinert mit Zitronensaft und Worcestershiresauce</span></div><em>10,80 &euro;</em></li><li class="it" data-s="roastbeef rosa gebraten, kalt serviert mit hausgemachter sauce tartare, mariniertem pflücksalat"><div><b>Roastbeef rosa gebraten, kalt serviert</b><span>mit hausgemachter Sauce Tartare, mariniertem Pflücksalat</span></div><em>12,80 &euro;</em></li><li class="it" data-s="portion bratkartoffeln wahlweise dazu"><div><b>Portion Bratkartoffeln</b><span>wahlweise dazu</span></div><em>3,50 &euro;</em></li></ul></section><section class="cat" id="c2"><h2>Salate</h2><ul><li class="it" data-s="beilagensalat mit knackigen blattsalaten, gurken, minitomaten und karottenraspeln"><div><b>Beilagensalat</b><span>mit knackigen Blattsalaten, Gurken, Minitomaten und Karottenraspeln</span></div><em>3,80 &euro;</em></li><li class="it" data-s="ziegenpeter mit pflücksalaten, karottenraspeln, gurken, minitomaten, pfefferbirnen, cashewkernen, cranberries und gratiniertem ziegenkäse"><div><b>Ziegenpeter</b><span>mit Pflücksalaten, Karottenraspeln, Gurken, Minitomaten, Pfefferbirnen, Cashewkernen, Cranberries und gratiniertem Ziegenkäse</span></div><em>13,90 &euro;</em></li><li class="it" data-s="federvieh mit pflücksalaten, karottenraspeln, gurken und minitomaten, dazu gebratene hühnchenbrust vom freilandhof, sautierte paprika und zwiebelchen"><div><b>Federvieh</b><span>mit Pflücksalaten, Karottenraspeln, Gurken und Minitomaten, dazu gebratene Hühnchenbrust vom Freilandhof, sautierte Paprika und Zwiebelchen</span></div><em>14,80 &euro;</em></li></ul></section><section class="cat" id="c3"><h2>Hauptgerichte</h2><ul><li class="it" data-s="senfeier nach omas familienrezept (vegetarisch) in einer würzig-samtigen dijonsenfsauce und kartoffelstampf"><div><b>Senfeier nach Omas Familienrezept (vegetarisch)</b><span>in einer würzig-samtigen Dijonsenfsauce und Kartoffelstampf</span></div><em>9,90 &euro;</em></li><li class="it" data-s="gebratene couscous-taler (vegan) mit knackigem grillgemüse und einer zitronen-thymianschmelze"><div><b>Gebratene Couscous-Taler (vegan)</b><span>mit knackigem Grillgemüse und einer Zitronen-Thymianschmelze</span></div><em>12,40 &euro;</em></li><li class="it" data-s="herzhaftes schnitzel vom landschwein jägersmann mit klassischer champignonrahmsauce und steakhouse-fries"><div><b>Herzhaftes Schnitzel vom Landschwein Jägersmann</b><span>mit klassischer Champignonrahmsauce und Steakhouse-Fries</span></div><em>14,80 &euro;</em></li><li class="it" data-s="hausgemachte spareribs pikant-süß mariniert mit steakhouse-fries, sour cream und einem gebutterten maiskolben"><div><b>Hausgemachte Spareribs</b><span>pikant-süß mariniert mit Steakhouse-Fries, Sour Cream und einem gebutterten Maiskolben</span></div><em>15,60 &euro;</em></li><li class="it" data-s="zanderfilet auf der haut gebraten auf spitzkohl, kartoffelstampf und zitronen-thymianbutter"><div><b>Zanderfilet auf der Haut gebraten</b><span>auf Spitzkohl, Kartoffelstampf und Zitronen-Thymianbutter</span></div><em>17,50 &euro;</em></li><li class="it" data-s="bauerngrill-spieß saftige filets von schwein und rind am spieß mit sauce béarnaise, knackigem grillgemüse und steakhouse-fries"><div><b>Bauerngrill-Spieß</b><span>saftige Filets von Schwein und Rind am Spieß mit Sauce Béarnaise, knackigem Grillgemüse und Steakhouse-Fries</span></div><em>19,80 &euro;</em></li><li class="it" data-s="rumpsteak gebraten in thymian und rosmarin mit feinen schmorzwiebeln, hausgemachter kräuterbutter, knusprigen bratkartoffeln und knackigen blattsalaten"><div><b>Rumpsteak gebraten in Thymian und Rosmarin</b><span>mit feinen Schmorzwiebeln, hausgemachter Kräuterbutter, knusprigen Bratkartoffeln und knackigen Blattsalaten</span></div><em>21,80 &euro;</em></li></ul></section><section class="cat" id="c4"><h2>Dessert</h2><ul><li class="it" data-s="gebackenes schokoladen-törtchen mit flüssigem kern, einer kugel bourbon-vanilleeis und gezuckerter minze"><div><b>Gebackenes Schokoladen-Törtchen</b><span>mit flüssigem Kern, einer Kugel Bourbon-Vanilleeis und gezuckerter Minze</span></div><em>6,80 &euro;</em></li></ul></section><p id="none">Nichts gefunden.</p></main>
+<footer><div class="in"><b>Severus-Stube</b><br>Untere Marktstraße 7, 56154 Boppard
+<div class="demo">Demo-Entwurf, noch nicht veröffentlicht. Preise laut öffentlichem Verzeichnis (speisekarte.de), Stand Speisekarte vom 29.04.2024. Maßgeblich ist die Karte vor Ort. Angaben zu Allergenen und Zusatzstoffen erhalten Sie vor Ort.</div></div></footer>
+<script>
+var q=document.getElementById('q');q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),n=0;
+document.querySelectorAll('.it').forEach(function(e){var ok=!v||e.dataset.s.indexOf(v)>-1;e.classList.toggle('hide',!ok);if(ok)n++});
+document.querySelectorAll('.cat').forEach(function(s){s.classList.toggle('hide',!s.querySelector('.it:not(.hide)'))});
+document.getElementById('none').style.display=n?'none':'block'});
+</script></body></html>
